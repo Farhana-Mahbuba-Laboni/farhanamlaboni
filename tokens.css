@@ -1,0 +1,47 @@
+/* ======================================================================
+   FARHANA PORTFOLIO DESIGN TOKENS (Modern Monopoly Board System v1.0)
+   Source of truth for colors, typography, borders, radii, and motion.
+   See DESIGN_SYSTEM.md for full usage rules and component anatomy.
+   ====================================================================== */
+
+:root {
+  /* 1. Surfaces & Board Canvas */
+  --bg-board: #F5FAF7;           /* Ultra-light airy Monopoly mint */
+  --surface-card: #FFFFFF;       /* Pure white Title Deed cards & tracks */
+  --surface-hover-soft: #F4F9F6; /* Subtle tint for left brand hover */
+
+  /* 2. Typography Ink (All WCAG AA/AAA Verified on #FFFFFF & #F5FAF7) */
+  --ink-primary: #14221B;        /* Deep slate-pine (16.1:1 on white) */
+  --ink-body: #31443A;           /* Body copy (10.3:1 on white) */
+  --ink-muted: #4A6055;          /* Secondary metadata (6.5:1 on white, 6.2:1 on mint) */
+
+  /* 3. Board Borders */
+  --border-board: #1C2E25;       /* Outer track border */
+  --border-soft: rgba(28, 46, 37, 0.22);
+
+  /* 4. Brand Color (You: Figurine, Status Pill, Active Nav, Primary Hover, How I Work) */
+  --brand-forest: #1D6B45;       /* 6.48:1 AA with #FFFFFF */
+  --brand-forest-dark: #155335;  /* Active/pressed state */
+
+  /* 5. Official Monopoly Property Headers (All WCAG AA/AAA Verified) */
+  --prop-orange: #EF8C00;        /* Daraz Case Study (+ #14221B ink = 8.3:1 AAA) */
+  --prop-yellow: #F7D93C;        /* Playground Side Builds (+ #14221B ink = 11.7:1 AAA) */
+  --prop-darkblue: #0D5CA3;      /* Reserved: KothayApply Case Study (+ #FFFFFF ink = 6.8:1 AA) */
+  --prop-lightblue: #B9E3F7;     /* Reserved: Serial Queue Case Study (+ #14221B ink = 12.1:1 AAA) */
+  --mark-go-red: #C92A2A;        /* Graphic GO mark on homepage ONLY */
+
+  /* 6. Unified Chance Gold-Cream Metadata Tags */
+  --tag-bg: #FEF6D8;
+  --tag-ink: #704B00;            /* 7.1:1 AAA on #FEF6D8 */
+  --tag-border: rgba(191, 137, 10, 0.42);
+
+  /* 7. Typography Families */
+  --font-display: 'League Spartan', 'Futura', 'Avenir Next', -apple-system, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* 8. Radii & Motion Budget (Hard cap: 150ms ease-out) */
+  --radius-track: 14px;
+  --radius-card: 10px;
+  --radius-control: 8px;
+  --motion-fast: 140ms ease-out;
+}

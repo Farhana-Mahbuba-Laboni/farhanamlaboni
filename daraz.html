@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daraz works when you search. But what if you want to browse? · Farhana Mahbuba Laboni</title>
+  <meta name="description" content="Categories are buried 5 taps deep, only 6% rely primarily on Channels to browse, and 49 pages have no filters. I redesigned how shoppers explore Daraz without Search." />
+  <meta name="theme-color" content="#F5FAF7" />
+  <link rel="canonical" href="https://farhanamlaboni.vercel.app/daraz" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://farhanamlaboni.vercel.app/daraz" />
+  <meta property="og:title" content="Daraz works when you search. But what if you want to browse?" />
+  <meta property="og:description" content="Categories are buried 5 taps deep, only 6% rely primarily on Channels to browse, and 49 pages have no filters. UX case study by Farhana Mahbuba Laboni." />
+  <meta property="og:image" content="https://farhanamlaboni.vercel.app/assets/daraz/01_hero_cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=League+Spartan:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./tokens.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to case study</a>
+
+  <!-- TOP MONOPOLY BOARD-EDGE NAVBAR -->
+  <header class="board-top-track">
+    <div class="board-top-inner">
+      <a href="./index.html" class="corner-brand">
+        <span class="brand-name">Farhana Mahbuba Laboni</span>
+        <span class="brand-meta">UX &amp; Product Design · Dhaka</span>
+      </a>
+
+      <nav class="board-nav-tabs" aria-label="Main navigation">
+        <a href="./case-studies.html" class="board-space-tab is-active">
+          <span class="space-sub">Archive</span>
+          <span class="space-label">Case Studies</span>
+        </a>
+        <a href="./playground.html" class="board-space-tab">
+          <span class="space-sub">Side Builds</span>
+          <span class="space-label">Playground</span>
+        </a>
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="board-space-tab">
+          <span class="space-sub">PDF</span>
+          <span class="space-label">Resume <span class="resume-arrow" aria-hidden="true">↗</span></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="board-container">
+    <div class="article-wrap">
+      <div class="article-back-row">
+        <a href="./index.html" class="tile-btn tile-btn-quiet tile-btn-sm">← Back to Home</a>
+      </div>
+
+      <article class="board-track-shell">
+        <div class="board-track-inner">
+          <!-- Monopoly Orange Title Deed Header (8.3:1 AAA contrast with dark ink) -->
+          <div class="case-prop-band case-prop-band-orange case-prop-band-hero">
+            <div class="case-prop-title-wrap">
+              <span class="case-num">01</span>
+              <h1 class="case-prop-title case-prop-title-hero">Daraz works when you search. But what if you want to browse?</h1>
+            </div>
+            <span class="case-timeline-badge">November 2026</span>
+          </div>
+
+          <div class="article-pad">
+            <!-- Tags -->
+            <div class="tags-row">
+              <span class="prop-tag">E-Commerce</span>
+              <span class="prop-tag">Mobile App</span>
+              <span class="prop-tag">Information Architecture</span>
+              <span class="prop-tag">Independent Case Study</span>
+            </div>
+
+            <hr class="article-divider" />
+
+            <!-- Verbatim Lead -->
+            <p class="article-lead">Categories are buried 5 taps deep, only 6% rely primarily on Channels to browse, and 49 pages have no filters. I redesigned how shoppers explore Daraz without Search.</p>
+
+            <!-- Hero Visual (2048px sharp + click-to-zoom!) -->
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/01_hero_cover.webp" data-zoom-alt="Daraz browse redesign overview">
+                <img src="./assets/daraz/01_hero_cover.webp" alt="Daraz browse redesign overview" width="2048" height="1434" fetchpriority="high" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <!-- How I investigated -->
+            <h2 class="article-h2">How I investigated</h2>
+
+            <div class="article-2col">
+              <div class="article-col-stack">
+                <div class="callout-box">
+                  <p class="callout-title">Survey (100 Responses)</p>
+                  <p class="callout-meta">Google Form</p>
+                  <details class="notion-toggle">
+                    <summary>Sample breakdown</summary>
+                    <ul>
+                      <li>92 of the respondents had used Daraz before.</li>
+                      <li>Out of those 92, 84 were familiar with the app (48 familiar, 36 somewhat familiar).</li>
+                    </ul>
+                  </details>
+                </div>
+
+                <div class="callout-box">
+                  <p class="callout-title">Filter audit (7 Channels)</p>
+                  <p class="callout-meta">Live app</p>
+                  <p class="article-p">Audited filter availability across all Channel category pages.</p>
+                </div>
+              </div>
+
+              <div class="article-col-stack">
+                <div class="callout-box">
+                  <p class="callout-title">Usability test + Interviews (5 Users)</p>
+                  <p class="callout-meta">Live app · Google Meet</p>
+                  <details class="notion-toggle">
+                    <summary>Tasks</summary>
+                    <ul>
+                      <li>Find sneakers between ৳2,000–৳3,000 using your preferred method.</li>
+                      <li>Find a blender from the Home screen without using the main Search bar.</li>
+                      <li>Find 5-star-rated jeans in DarazLook and Buy More Save More by browsing their categories.</li>
+                      <li>Short follow-up interview on filters, Categories, and Channels.</li>
+                    </ul>
+                  </details>
+                </div>
+
+                <div class="callout-box">
+                  <p class="callout-title">Validation test (6 Users)</p>
+                  <p class="callout-meta">Figma prototype · Google Meet</p>
+                  <details class="notion-toggle">
+                    <summary>Tasks</summary>
+                    <ul>
+                      <li>Find daily essentials with free delivery starting from Home.</li>
+                      <li>Browse skincare products from Home, then switch between Categories and Subcategories.</li>
+                    </ul>
+                  </details>
+                </div>
+              </div>
+            </div>
+
+            <!-- Main Problem Section -->
+            <h2 class="article-h2">Why browsing on Daraz pushes users back to Search</h2>
+
+            <!-- Section 1 -->
+            <h2 class="article-h2">1. Categories are hidden</h2>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/02_sec1_hidden.webp" data-zoom-alt="Categories buried 5 taps deep in Daraz">
+                <img src="./assets/daraz/02_sec1_hidden.webp" alt="Categories buried 5 taps deep in Daraz" width="2048" height="3891" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <h3 class="article-h3">What research showed</h3>
+
+            <div class="article-2col">
+              <div class="callout-box">
+                <p class="callout-stat">3/5</p>
+                <p class="callout-meta">Usability test</p>
+                <p class="article-p">Got stuck when asked to find a blender from Home without Search.</p>
+              </div>
+              <div class="callout-box">
+                <p class="callout-stat">4/5</p>
+                <p class="callout-meta">Interview</p>
+                <p class="article-p">Said they preferred Categories over Channels.</p>
+              </div>
+            </div>
+
+            <h3 class="article-h3">What I redesigned: 1 tap from Home</h3>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/03_sec1_redesign.webp" data-zoom-alt="Redesigned 1-tap Categories from Home">
+                <img src="./assets/daraz/03_sec1_redesign.webp" alt="Redesigned 1-tap Categories from Home" width="2048" height="1320" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <h3 class="article-h3">Did it work?</h3>
+
+            <div class="article-2col">
+              <div class="callout-box">
+                <p class="callout-stat">0/6</p>
+                <p class="callout-meta">Validation test</p>
+                <p class="article-p">Got stuck trying to browse without Search.</p>
+              </div>
+              <div class="callout-box">
+                <p class="callout-stat">5/6</p>
+                <p class="callout-meta">Validation test</p>
+                <p class="article-p">Went straight to the right Category from Home.</p>
+              </div>
+            </div>
+
+            <h3 class="article-h3">One catch: where does a Category tap land?</h3>
+            <p class="article-p">Daraz didn't have direct Category entry from Home before, so I designed the landing flow too.</p>
+
+            <div class="article-2col">
+              <div class="callout-box">
+                <p class="callout-title">Straight to products</p>
+                <p class="article-p">Each shortcut opens directly to that Category's product listing page.</p>
+              </div>
+              <div class="callout-box">
+                <p class="callout-title">Familiar subcategory options</p>
+                <p class="article-p">Kept Daraz's existing subcategory bar at the top so shoppers go straight to products without losing ways to narrow down.</p>
+              </div>
+            </div>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/04_sec1_landing_flow.webp" data-zoom-alt="Direct category landing flow">
+                <img src="./assets/daraz/04_sec1_landing_flow.webp" alt="Direct category landing flow" width="2048" height="1423" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <h3 class="article-h3">Did they understand it?</h3>
+
+            <div class="callout-box">
+              <p class="callout-stat">6/6</p>
+              <p class="callout-meta">Validation test</p>
+              <p class="article-p">Navigated Categories and Subcategories with zero issues.</p>
+              <figure class="article-figure article-figure-nested">
+                <button type="button" data-zoom-src="./assets/daraz/05_sec1_validation.gif" data-zoom-alt="Prototype validation recording of Categories and Subcategories">
+                  <img src="./assets/daraz/05_sec1_validation.gif" alt="Prototype validation recording of Categories and Subcategories" width="1862" height="1504" loading="lazy" decoding="async" />
+                </button>
+                <span class="zoom-hint">Click animation to zoom</span>
+              </figure>
+            </div>
+
+            <!-- Section 2 -->
+            <h2 class="article-h2">2. Channels are not clear enough</h2>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/06_sec2_channels_scroll.gif" data-zoom-alt="Daraz Channels horizontal scroll recording">
+                <img src="./assets/daraz/06_sec2_channels_scroll.gif" alt="Daraz Channels horizontal scroll recording" width="1200" height="336" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click animation to zoom</span>
+            </figure>
+
+            <div class="article-2col">
+              <div class="callout-box">
+                <p class="callout-title">No clear grouping</p>
+                <p class="article-p">Games, deals, and shops are all mixed together.</p>
+              </div>
+              <div class="callout-box">
+                <p class="callout-title">Unclear names</p>
+                <p class="article-p">What do Daraz Mall, Choice, or DarazLook mean to a casual user?</p>
+              </div>
+            </div>
+
+            <div class="callout-box">
+              <p class="callout-title">Redundant entries</p>
+              <p class="article-p">Favorites duplicates the same Channel list. Affiliate Program is an earning feature, not a shopping destination, and My Affiliates already lives under Account.</p>
+            </div>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/07_sec2_redundant.webp" data-zoom-alt="Redundant Channel entries audit">
+                <img src="./assets/daraz/07_sec2_redundant.webp" alt="Redundant Channel entries audit" width="2048" height="2613" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <h3 class="article-h3">What research showed</h3>
+
+            <div class="article-2col">
+              <div class="article-col-stack">
+                <div class="callout-box">
+                  <p class="callout-stat">4/5</p>
+                  <p class="callout-meta">Usability test</p>
+                  <p class="article-p">Hesitated when picking a Channel. Only one frequent user chose confidently.</p>
+                </div>
+                <div class="callout-box">
+                  <p class="callout-stat">Only 6%</p>
+                  <p class="callout-meta">Survey</p>
+                  <p class="article-p">Primarily browse via Channels, even though that's where Daraz puts its main deals and official stores.</p>
+                </div>
+              </div>
+              <div class="article-col-stack">
+                <div class="callout-box">
+                  <p class="callout-stat">67.9%</p>
+                  <p class="callout-meta">Survey</p>
+                  <p class="article-p">Of familiar users didn't find choosing a Channel easy.</p>
+                </div>
+                <div class="callout-box">
+                  <p class="callout-meta">Interview</p>
+                  <p class="article-p">Participants preferred fewer entry points and a more organized browsing experience.</p>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="article-h3">What I redesigned: 7 Channels, grouped by intent</h3>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/08_sec2_redesign.webp" data-zoom-alt="7 Channels grouped by intent redesign">
+                <img src="./assets/daraz/08_sec2_redesign.webp" alt="7 Channels grouped by intent redesign" width="2048" height="1331" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <h3 class="article-h3">Did it work?</h3>
+
+            <div class="article-2col">
+              <div class="callout-box">
+                <p class="callout-stat">2/6</p>
+                <p class="callout-meta">Validation test</p>
+                <p class="article-p">Picked Daraz Choice for the daily essentials + free delivery task.</p>
+              </div>
+              <div class="callout-box">
+                <p class="callout-stat">4/6</p>
+                <p class="callout-meta">Validation test</p>
+                <p class="article-p">Went straight to familiar Categories instead (like Groceries or Home &amp; Lifestyle).</p>
+              </div>
+            </div>
+
+            <div class="callout-box">
+              <p class="callout-title">Still overlooked or unclear</p>
+              <p class="callout-meta">Validation test</p>
+              <p class="article-p">One participant didn't notice Daraz Choice, and another wasn't clear on how Channels differed from Categories.</p>
+            </div>
+
+            <h3 class="article-h3">Iterating to V2: making Channels harder to miss</h3>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/09_sec2_v2.webp" data-zoom-alt="V2 iteration making Channels harder to miss">
+                <img src="./assets/daraz/09_sec2_v2.webp" alt="V2 iteration making Channels harder to miss" width="2048" height="1423" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <!-- Section 3 -->
+            <h2 class="article-h2">3. Most channel category pages have no filters</h2>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/10_sec3_no_filters.webp" data-zoom-alt="Missing filters on Daraz channel category pages">
+                <img src="./assets/daraz/10_sec3_no_filters.webp" alt="Missing filters on Daraz channel category pages" width="2048" height="1423" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <h3 class="article-h3">What research showed</h3>
+
+            <div class="article-2col">
+              <div class="article-col-stack">
+                <div class="callout-box">
+                  <p class="callout-stat">52%</p>
+                  <p class="callout-meta">Survey</p>
+                  <p class="article-p">Users want consistent filters across Daraz.</p>
+                </div>
+                <div class="callout-box">
+                  <p class="callout-stat">5/5</p>
+                  <p class="callout-meta">Usability test</p>
+                  <p class="article-p">Couldn't find 5-star jeans because DarazLook and Buy More Save More had no filters.</p>
+                </div>
+              </div>
+              <div class="article-col-stack">
+                <div class="callout-box">
+                  <p class="callout-stat">64.3%</p>
+                  <p class="callout-meta">Survey</p>
+                  <p class="article-p">Of familiar users reported missing filters or sorting.</p>
+                </div>
+                <div class="callout-box">
+                  <p class="callout-title">Price and rating mattered most</p>
+                  <p class="callout-meta">Interview</p>
+                  <p class="article-p">Users relied on them to narrow down products and expected filters in a consistent spot.</p>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="article-h3">How widespread was the problem?</h3>
+            <p class="article-p">To see if this was just a few pages or a bigger pattern, I audited category-level listing pages across all 7 Channels. 5 out of 7 Channels (49 pages total) had no filters.</p>
+
+            <div class="table-scroll">
+              <table class="audit-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Channel</th>
+                    <th scope="col">Listing Type / Categories</th>
+                    <th scope="col">Pages Without Filters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Beauty</td><td>17 categories</td><td>17</td></tr>
+                  <tr><td>DarazLook</td><td>12 categories</td><td>12</td></tr>
+                  <tr><td>Buy More Save More</td><td>10 categories</td><td>10</td></tr>
+                  <tr><td>Choice</td><td>6 categories</td><td>6</td></tr>
+                  <tr><td>Fast Delivery</td><td>4 categories</td><td>4</td></tr>
+                  <tr><td>Daraz Mall</td><td>Shop-level listings</td><td>0</td></tr>
+                  <tr><td>Official Mobile</td><td>Shop-level listings</td><td>0</td></tr>
+                  <tr><td>Total</td><td>7 Channels</td><td>49 pages</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="article-h3">What I redesigned: Consistent filters across all 7 Channels</h3>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/11_sec3_redesign_1.webp" data-zoom-alt="Consistent filters across all 7 Channels redesign part 1">
+                <img src="./assets/daraz/11_sec3_redesign_1.webp" alt="Consistent filters across all 7 Channels redesign part 1" width="2048" height="1423" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <figure class="article-figure">
+              <button type="button" data-zoom-src="./assets/daraz/12_sec3_redesign_2.webp" data-zoom-alt="Consistent filters across all 7 Channels redesign part 2">
+                <img src="./assets/daraz/12_sec3_redesign_2.webp" alt="Consistent filters across all 7 Channels redesign part 2" width="2048" height="1423" loading="lazy" decoding="async" />
+              </button>
+              <span class="zoom-hint">Click image to zoom</span>
+            </figure>
+
+            <!-- Reflection -->
+            <h2 class="article-h2">Reflection</h2>
+
+            <h3 class="article-h3">The survey almost sent me in the wrong direction</h3>
+            <p class="article-p">In the survey, 65% of respondents picked the Channel layout. If I had stopped there, I would have doubled down on Channels. Follow-up interviews showed they only liked how it looked. When the visual style was the same, 4/5 actually preferred Categories. Pairing survey numbers with real conversations changed the direction of the whole project.</p>
+
+            <h3 class="article-h3">One open question</h3>
+            <p class="article-p">V2 came out of my validation round, so the new 3-group layout hasn't been tested with users. It's still an open question whether moving Deals &amp; Benefits to the top helps more people spot Daraz Choice.</p>
+
+            <hr class="article-divider" />
+
+            <!-- Supporting data -->
+            <div class="callout-box">
+              <p class="callout-title">Supporting data</p>
+              <p class="article-p">
+                <a
+                  href="https://docs.google.com/spreadsheets/d/1MCrF7ODWx8Lf8FhgFcDF4FAwZJBYRY8MhBbFkJBSnPs/edit?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="article-link"
+                >Daraz Browsing Survey (Responses) ↗</a>
+              </p>
+            </div>
+
+            <p class="callout-meta">Based on the Daraz Bangladesh mobile app as of Nov 2026.</p>
+
+            <div class="article-footer-actions">
+              <a href="./index.html" class="tile-btn tile-btn-sm">← Back to Home</a>
+              <button type="button" class="tile-btn tile-btn-quiet tile-btn-sm" data-copy-email="farhanamlaboni@gmail.com" title="Click to copy email">Email</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Crisp Flat Click-to-Zoom Lightbox (Zero blur!) -->
+  <div id="imgLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Zoomed case study image">
+    <div class="lightbox-content">
+      <div class="lightbox-actions">
+        <button id="lightboxClose" type="button" class="lightbox-close">Close (Esc)</button>
+        <a id="lightboxRaw" class="lightbox-close lightbox-raw" href="#" target="_blank" rel="noopener noreferrer">Open full size ↗</a>
+      </div>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <footer class="quiet-footer">© 2026 Farhana Mahbuba Laboni</footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>
