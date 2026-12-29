@@ -33,24 +33,40 @@
     });
   });
 
-  // 2. WCAG 2.2 AA Click-to-Zoom Lightbox (Focus trap, inert background, Esc close, zero inline styles)
+  // 2. WCAG 2.2 AA Click-to-Zoom Lightbox (Centered in-place 2x pan/zoom, focus trap, inert background, zero inline styles)
   const lightbox = document.getElementById('imgLightbox');
   if (lightbox) {
     const lbImg = document.getElementById('lightboxImg');
     const lbClose = document.getElementById('lightboxClose');
-    const lbRaw = document.getElementById('lightboxRaw');
+    const lbZoom = document.getElementById('lightboxZoom');
+    const lbStage = document.getElementById('lightboxStage');
     const bgLandmarks = Array.from(document.querySelectorAll('body > header, body > main, body > footer, body > .skip-link'));
     let lastTrigger = null;
+    let isZoomed = false;
 
     function getFocusable() {
-      return [lbClose, lbRaw].filter(Boolean);
+      return [lbZoom, lbClose].filter(Boolean);
+    }
+
+    function setZoom(next) {
+      isZoomed = next;
+      lbImg.classList.toggle('is-zoomed', isZoomed);
+      if (lbStage) {
+        lbStage.classList.toggle('is-zoomed', isZoomed);
+        lbStage.scrollTop = 0;
+        lbStage.scrollLeft = 0;
+      }
+      if (lbZoom) {
+        lbZoom.textContent = isZoomed ? 'Reset zoom' : 'Zoom 2x';
+        lbZoom.setAttribute('aria-pressed', isZoomed ? 'true' : 'false');
+      }
     }
 
     function openLightbox(src, alt, triggerEl) {
       lastTrigger = triggerEl;
+      setZoom(false);
       lbImg.src = src;
       lbImg.alt = alt || 'Zoomed case study visual';
-      if (lbRaw) lbRaw.href = src;
       bgLandmarks.forEach((el) => { el.inert = true; });
       document.body.classList.add('lightbox-open');
       lightbox.classList.add('is-open');
@@ -59,6 +75,7 @@
     }
 
     function closeLightbox() {
+      setZoom(false);
       lightbox.classList.remove('is-open');
       lightbox.setAttribute('aria-hidden', 'true');
       document.body.classList.remove('lightbox-open');
@@ -77,9 +94,13 @@
       });
     });
 
+    if (lbZoom) {
+      lbZoom.addEventListener('click', () => setZoom(!isZoomed));
+    }
+    lbImg.addEventListener('click', () => setZoom(!isZoomed));
     lbClose.addEventListener('click', closeLightbox);
     lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
+      if (e.target === lightbox || e.target === lbStage) closeLightbox();
     });
     document.addEventListener('keydown', (e) => {
       if (!lightbox.classList.contains('is-open')) return;

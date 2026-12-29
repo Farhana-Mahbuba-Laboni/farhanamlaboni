@@ -28,7 +28,7 @@
     <div class="board-top-inner">
       <a href="./index.html" class="corner-brand">
         <span class="brand-name">Farhana Mahbuba Laboni</span>
-        <span class="brand-meta">UX &amp; Product Design · Dhaka</span>
+        <span class="brand-meta">UX &amp; Product Designer · Dhaka</span>
       </a>
 
       <nav class="board-nav-tabs" aria-label="Main navigation">
@@ -369,6 +369,7 @@
             <h3 class="article-h3">How widespread was the problem?</h3>
             <p class="article-p">To see if this was just a few pages or a bigger pattern, I audited category-level listing pages across all 7 Channels. 5 out of 7 Channels (49 pages total) had no filters.</p>
 
+            <p class="table-swipe-hint" aria-hidden="true">Swipe table horizontally →</p>
             <div class="table-scroll">
               <table class="audit-table">
                 <thead>
@@ -443,14 +444,16 @@
     </div>
   </main>
 
-  <!-- Crisp Flat Click-to-Zoom Lightbox (Zero blur!) -->
+  <!-- Crisp Flat Click-to-Zoom Lightbox (Centered in-place 2x pan/zoom, zero new tabs!) -->
   <div id="imgLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Zoomed case study image">
-    <div class="lightbox-content">
+    <div class="lightbox-shell">
       <div class="lightbox-actions">
+        <button id="lightboxZoom" type="button" class="lightbox-close lightbox-raw" aria-pressed="false">Zoom 2x</button>
         <button id="lightboxClose" type="button" class="lightbox-close">Close (Esc)</button>
-        <a id="lightboxRaw" class="lightbox-close lightbox-raw" href="#" target="_blank" rel="noopener noreferrer">Open full size ↗</a>
       </div>
-      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <div id="lightboxStage" class="lightbox-stage">
+        <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      </div>
     </div>
   </div>
 
