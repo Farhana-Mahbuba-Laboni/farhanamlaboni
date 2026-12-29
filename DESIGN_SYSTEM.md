@@ -56,7 +56,7 @@ Every color has one job. Never reuse brand Forest Green on Case Study headers.
 5. **Case Study Elements (`.article-wrap`):**
    - `.callout-box` (pure white, `1.25px` hairline, equal-height `.article-2col` stretch grids).
    - `.notion-toggle` (`<details>` closed by default, bordered clickable summary row).
-   - `.article-figure` (clickable `<button data-zoom-src="...">` opening the flat WCAG 2.2 Lightbox with focus trap, `Esc` close, and `Open full size ↗` on mobile).
+   - `.article-figure` (clickable `<button data-zoom-src="...">` opening the flat WCAG 2.2 Lightbox with focus trap, `Esc` close, and centered in-place `Zoom 2x` / `Reset` pan-zoom on mobile without leaving the page).
 
 ---
 
