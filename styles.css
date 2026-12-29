@@ -293,7 +293,7 @@ body {
   transform: translateY(-3px);
 }
 @media (max-width: 680px) {
-  .hero-figurine { height: 168px; }
+  .hero-figurine { height: 190px; }
 }
 
 .status-pill {
