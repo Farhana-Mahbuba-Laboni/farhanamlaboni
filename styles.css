@@ -228,7 +228,6 @@ body {
   background-color: var(--brand-forest);
   border-color: var(--brand-forest);
   color: #FFFFFF;
-  transform: translateY(-1px);
 }
 .tile-btn:hover::after,
 .tile-btn:active::after {
